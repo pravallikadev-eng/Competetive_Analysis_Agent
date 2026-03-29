@@ -1,0 +1,5 @@
+google-generativeai
+llama-index
+pandas
+numpy
+python-dotenv
